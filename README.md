@@ -1,5 +1,7 @@
 # DreamScope - Predict Your Vivid Dreams
 
+Take a look at Live Website : https://dream-scope-predict-your-vivid-drea.vercel.app/
+
 DreamScope is a modern web application that helps users track their daily habits and predict vivid dreams using AI-powered insights. By analyzing patterns in sleep, diet, exercise, and lifestyle factors, DreamScope provides personalized predictions and helps users unlock the mysteries of their subconscious mind.
 
 ## 🌟 Features
@@ -190,3 +192,4 @@ If you have any questions or need help, please open an issue on GitHub or contac
 ---
 
 **DreamScope** - Unlock the power of your dreams through data-driven insights.
+
